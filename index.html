@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UFL League</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stadium-bg">
+  <div class="lights"></div>
+  <div class="particles"></div>
+  <div class="fireworks">
+    <div class="fw fw1"></div>
+    <div class="fw fw2"></div>
+    <div class="fw fw3"></div>
+  </div>
+  <div class="fans"></div>
+</div>
+
+<div class="stadium-bg">
+<div class="lights"></div>
+<div class="particles"></div>
+</div>
+
+<header>
+  <div class="logoContainer">
+    <div class="leagueLogo">UFL</div>
+  </div>
+  <h1>UFL League</h1>
+</header>
+
+<div id="login">
+<h2>Вход</h2>
+<button id="guestBtn">Войти как гость</button>
+<button id="adminBtn">Войти как админ</button>
+</div>
+
+<nav>
+<button onclick="showSlide('home')">Главная</button>
+<button onclick="showSlide('table')">Таблица</button>
+<button onclick="showSlide('players')">Статистика игроков</button>
+<button onclick="showSlide('history')">История матчей</button>
+</nav>
+
+<section id="home" class="slide active">
+<div class="animatedBackground"></div>
+
+<h2>Добро пожаловать в United Football League (UFL)!</h2>
+<p class="bigText">
+UFL — это настоящая футбольная вселенная, где рождаются легенды.  
+Каждая команда сражается за честь и место в таблице.  
+Здесь топ-игроки создают ассисты и забивают решающие голы.  
+В этой лиге стратегия и командная работа важнее всего.  
+Добро пожаловать в UFL — лигу, где футбольная магия оживает!
+</p>
+
+<!-- Регламент -->
+<div class="reglament">
+<h2>UFL-REGULAMENT</h2>
+<p class="subText">ОФИЦИАЛЬНЫЙ РЕГЛАМЕНТ СОРЕВНОВАНИЙ</p>
+
+<div class="reglamentContent">
+
+<!-- Часть I -->
+<h3>⸻ ЧАСТЬ I. ОБЩИЕ ПОЛОЖЕНИЯ</h3>
+<p><strong>1. Статус соревнований</strong><br>
+1.1. UFL является независимой любительской футбольной лигой.<br>
+1.2. Все участники обязаны соблюдать настоящий Регламент.<br>
+1.3. Участие в турнире означает полное согласие с правилами, требованиями и решениями организаторов.<br>
+1.4. Решения лиги и организационного комитета являются окончательными и обязательными для исполнения.
+</p>
+
+<h3>2. Термины и определения</h3>
+<p>2.1. Организатор — UFL Football League.<br>
+2.2. Команда — коллектив, прошедший регистрацию и допущенный к участию в турнире.<br>
+2.3. Игрок — участник команды, внесённый в официальную заявку.<br>
+2.4. Матч — официальная игра между двумя командами согласно календарю соревнований.</p>
+
+<h3>3. Цели и задачи соревнований</h3>
+<p>3.1. Популяризация любительского футбола.<br>
+3.2. Развитие спортивной культуры и здорового образа жизни.<br>
+3.3. Предоставление участникам платформы для самореализации и командного взаимодействия.<br>
+3.4. Создание медийного пространства и формирование лояльного спортивного сообщества.</p>
+
+<h3>4. Руководство турниром</h3>
+<p>4.1. Общее руководство осуществляет организационный комитет UFL.<br>
+4.2. Проведение матчей обеспечивают: судейская коллегия, медиагруппа, технические специалисты.</p>
+
+<!-- Часть II -->
+<h3>⸻ ЧАСТЬ II. ФОРМАТ И ПРОВЕДЕНИЕ СОРЕВНОВАНИЙ</h3>
+<p>5. Календарь и формат турнира<br>
+5.1. Календарь игр формируется организатором и публикуется не позднее чем за 7 дней до старта сезона.<br>
+5.2. Формат соревнований — 7х7.<br>
+5.3. Матч состоит из 2 таймов по 40 минут.<br>
+5.4. Перерыв — 5 минут.<br>
+5.5. Замены — неограниченные (летучие).<br>
+5.6. Минимальный состав для начала игры — 5 игроков.<br>
+5.7. Турнир включает регулярный чемпионат («каждый с каждым») и стадию плей-офф.<br>
+5.8. Лучшие команды по итогам регулярного сезона выходят в плей-офф, где определяется чемпион UFL.
+</p>
+
+<h3>6. Условия проведения матчей</h3>
+<p>6.1. Матчи проводятся на полях, соответствующих формату 7х7.<br>
+6.2. Команды обязаны прибыть на матч не позднее чем за 20 минут до начала.<br>
+6.3. Стартовый состав и список замен предоставляются не позднее чем за 1 час до матча.<br>
+6.4. В случае неблагоприятных погодных условий организатор вправе перенести матч.</p>
+
+<h3>7. Переносы и изменения расписания</h3>
+<p>7.1. Команда вправе запросить перенос матча при согласовании с соперником и организаторами.<br>
+7.2. При форс-мажорных обстоятельствах решение принимает организатор.<br>
+7.3. Массовые переносы объявляются централизованно.</p>
+
+<!-- Часть III -->
+<h3>⸻ ЧАСТЬ III. КОМАНДЫ И УЧАСТНИКИ</h3>
+<h4>8. Регистрация команды</h4>
+<p>8.1. Для участия команда предоставляет заявку: минимум 7 игроков, максимум 30.<br>
+8.2.В заявке указываются: ФИО, дата рождения, фото (при необходимости).<br>
+8.3. Новые игроки могут быть добавлены до установленной организатором даты.<br>
+8.4. Игрок может быть заявлен только за одну команду.<br>
+8.5. Допускается аренда до 5 игроков из других команд UFL.<br>
+8.6. Игрок может выступать максимум за 3 команды за сезон (с учётом аренды).<br>
+8.7. В очных встречах игрок выступает только за свою основную команду.<br>
+8.8. Капитан команды отвечает за дисциплину игроков.
+</p>
+
+<h4>9. Смена названия команды</h4>
+<p>9.1. Команда имеет право сменить название один раз за сезон.<br>
+9.2. Смена производится только по согласованию с организатором.</p>
+
+<!-- Часть IV -->
+<h3>⸻ ЧАСТЬ IV. СПОРТИВНЫЕ ПРАВИЛА</h3>
+<p>10. Система очков<br>
+Победа — 3 очка<br>
+Ничья — 1 очко<br>
+Поражение — 0 очков
+</p>
+
+<h3>11. Определение мест в таблице</h3>
+<p>При равенстве очков учитываются:<br>
+1. Личные встречи<br>
+2. Разница мячей<br>
+3. Забитые голы<br>
+4. Чистота заявок (меньше технических нарушений)<br>
+5. Жеребьёвка
+</p>
+
+<h3>12. Дисциплина</h3>
+<p>12.1. Жёлтая карточка — предупреждение.<br>
+12.2. Две жёлтые = удаление.<br>
+12.3. Красная карточка — удаление.<br>
+12.4. Удалённый игрок пропускает минимум один следующий матч.<br>
+12.5. Решения арбитра окончательны.</p>
+
+<!-- Часть V -->
+<h3>⸻ ЧАСТЬ V. ФИНАНСОВЫЕ УСЛОВИЯ И САНКЦИИ</h3>
+<p>13. Вступительный взнос<br>
+13.1. Стоимость участия — 3 000 ₽ с команды.<br>
+13.2. Оплата производится до начала сезона.<br>
+13.3. Без оплаты команда не допускается к участию.
+</p>
+
+<p>14. Штрафы и санкции<br>
+• Первое опоздание — предупреждение<br>
+• Второе — 300 ₽<br>
+• Каждое последующее — 500 ₽<br>
+• Неявка — техническое поражение 0:3 + 500 ₽<br>
+• Незаявленный игрок — тех. поражение + 500 ₽<br>
+• Отказ продолжать матч — тех. поражение + 200 ₽<br>
+• До оплаты штрафов команда не допускается к играм<br>
+• С каждой команды за каждую сыгранную игру плата 500 ₽
+</p>
+
+<!-- Часть VI -->
+<h3>⸻ ЧАСТЬ VI. НАГРАЖДЕНИЕ</h3>
+<p>15. Награды<br>
+15.1. Кубок чемпиона UFL.<br>
+15.2. Медали призёрам.<br>
+15.3. Индивидуальные награды: Лучший игрок, Лучший бомбардир, Лучший вратарь, MVP сезона
+</p>
+
+<!-- Часть VII -->
+<h3>⸻ ЧАСТЬ VII. ЗАКЛЮЧИТЕЛЬНЫЕ ПОЛОЖЕНИЯ</h3>
+<p>16. Заключительные положения<br>
+16.1. Все спорные ситуации решаются организаторами UFL.<br>
+16.2. Регламент может дополняться и изменяться организатором.<br>
+16.3. Решения лиги являются окончательными и обжалованию не подлежат.<br>
+16.4. В случае нарушения правил в штрафной будет назначен БУЛЛИТ
+</p>
+
+</div>
+</div>
+
+</section>
+
+<!-- Далее остальные слайды: Таблица, Игроки, История матчей -->
+<!-- Они остаются полностью такими же, как у тебя были -->
+
+<tbody id="tableBody"></tbody>
+<section id="table" class="slide">
+<h2>Таблица команд</h2>
+<table id="leagueTable">
+<tr>
+<th>Место</th><th>Команда</th><th>W</th><th>D</th><th>L</th><th>ЗМ</th><th>ПМ</th><th>РМ</th><th>ОЧ</th>
+</tr>
+<tr><td>0</td><td contenteditable="false">ФК Лайт</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">Нелегалы 95</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">Ganjubasiki</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">IMPERIAL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Vortex</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Passaengers</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Черви</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Pelmeni United</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">Tigers</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">Анжи</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">TECHNARI</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Гарсон</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Knight</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC MOSCOW</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td contenteditable="false">FC Братеево</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+</section>
+
+<section id="players" class="slide">
+<h2>Статистика игроков (топ 10)</h2>
+<table id="playersTable">
+<tr><th>Игрок</th><th>Команда</th><th>Голы</th><th>Ассисты</th><th>Голевые действия</th></tr>
+<tr><td contenteditable="false">Игрок1</td><td contenteditable="false">ФК Лайт</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок2</td><td contenteditable="false">Нелегалы 95</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок3</td><td contenteditable="false">Ganjubasiki</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок4</td><td contenteditable="false">IMPERIAL</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок5</td><td contenteditable="false">FC Vortex</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок6</td><td contenteditable="false">FC Passaengers</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок7</td><td contenteditable="false">FC Черви</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок8</td><td contenteditable="false">FC Pelmeni United</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок9</td><td contenteditable="false">Tigers</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td contenteditable="false">Игрок10</td><td contenteditable="false">Анжи</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+</section>
+
+<section id="history" class="slide">
+<h2>История матчей</h2>
+<p id="historyContent" contenteditable="false">Здесь будут результаты всех игр сезона.</p>
+</section>
+
+<script src="script.js"></script>
+
+<div class="fireworks">
+<div class="firework"></div>
+<div class="firework"></div>
+<div class="firework"></div>
+</div>
+
+<div class="fireworks">
+<div class="fw fw1"></div>
+<div class="fw fw2"></div>
+<div class="fw fw3"></div>
+</div>
+
+<div class="smoke">
+<div class="smoke1"></div>
+<div class="smoke2"></div>
+</div>
+
+<div class="grass">
+
+<button onclick="adminLogin()" style="position:fixed;top:20px;right:20px;z-index:1000;">
+Админ
+</button>
+
+<div id="adminPanel" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%);
+background:#111; color:white; padding:20px; z-index:1001; width:90%; max-width:400px; border-radius:10px;">
+
+<h3>Добавить команду</h3>
+<input type="text" id="teamName" placeholder="Название команды">
+<button onclick="addTeam()">Добавить</button>
+
+</div>
+
+</body>
+</html>
